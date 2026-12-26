@@ -1,8 +1,5 @@
-# Sistema de gestión de turnos y descansos médicos
-
-Aplicación web para organizar los turnos y descansos de los residentes del Posgrado de Medicina Interna del Sanatorio Hermano Pedro (Guatemala), basada en microservicios.
-
-Proyecto de práctica profesional de Ingeniería en Informática y Sistemas, Universidad Rafael Landívar (2026).
+# Sistema de gestión de turnos y descansos del personal médico 
+Aplicación web para organizar los turnos y descansos de los residentes del Posgrado de Medicina Interna del Sanatorio Hermano Pedro (Guatemala), basada en microservicios| Proyecto de práctica profesional de Ingeniería en Informática y Sistemas.
 
 ## El problema
 

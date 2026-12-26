@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="drawio">
+  <diagram name="Arquitectura" id="page1">
+    <mxGraphModel dx="1" dy="1" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="850" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Título -->
+        <mxCell id="2" value="Arquitectura del Sistema - Sistema Gestor de Turnos" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="10" width="700" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Frontend -->
+        <mxCell id="3" value="&lt;b&gt;FRONTEND (React SPA)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;puerto 3000&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8D5F5;strokeColor=#8B5CF6;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="60" width="400" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- AuthService -->
+        <mxCell id="10" value="&lt;b&gt;AuthService&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;puerto 5001&lt;hr&gt;&lt;b&gt;Controllers:&lt;/b&gt;&lt;br&gt;AuthController&lt;br&gt;&amp;nbsp;&amp;nbsp;- POST /login (JWT)&lt;br&gt;&amp;nbsp;&amp;nbsp;- PUT /actualizar-jefe&lt;br&gt;&amp;nbsp;&amp;nbsp;- POST /resetear-contrasena&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#3B82F6;strokeWidth=2;fontSize=12;verticalAlign=top;paddingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="200" width="350" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- UserService -->
+        <mxCell id="20" value="&lt;b&gt;UserService&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;puerto 5002&lt;hr&gt;&lt;b&gt;Controllers:&lt;/b&gt;&lt;br&gt;ResidentesController (CRUD)&lt;br&gt;GruposController (grupos/jefe)&lt;br&gt;ServiciosController (CRUD)&lt;br&gt;EstudioController (plan estudio)&lt;br&gt;CiclosController&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#10B981;strokeWidth=2;fontSize=12;verticalAlign=top;paddingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="475" y="200" width="350" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- ScheduleService -->
+        <mxCell id="30" value="&lt;b&gt;ScheduleService&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;puerto 5003&lt;hr&gt;&lt;b&gt;Controllers:&lt;/b&gt;&lt;br&gt;TurnosController&lt;br&gt;ServiciosGrupoController&lt;br&gt;BienestarController&lt;br&gt;ClasesController / ExamenController&lt;br&gt;NotificacionesController&lt;hr&gt;&lt;i&gt;&lt;b&gt;Background Services:&lt;/b&gt;&lt;br&gt;RecordatorioCoordinadorService&lt;br&gt;RecordatorioServicioService&lt;br&gt;RecordatorioTurnoService&lt;br&gt;TurnoEstadoService&lt;/i&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#F59E0B;strokeWidth=2;fontSize=12;verticalAlign=top;paddingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="890" y="200" width="350" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- AuthServiceDB -->
+        <mxCell id="40" value="&lt;b&gt;AuthServiceDB&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;auth_residente&lt;br&gt;auth_coordinador&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#DBEAFE;strokeColor=#3B82F6;strokeWidth=2;size=15;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="100" y="480" width="270" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UserServiceDB -->
+        <mxCell id="50" value="&lt;b&gt;UserServiceDB&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;Residente, Grupo, GrupoResidente&lt;br&gt;Ciclo, Servicio, PlanEstudio&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#D1FAE5;strokeColor=#10B981;strokeWidth=2;size=15;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="515" y="480" width="270" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ScheduleServiceDB -->
+        <mxCell id="60" value="&lt;b&gt;ScheduleServiceDB&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;Turno, AsignacionTurnoServicio&lt;br&gt;AsignacionServicioResidente&lt;br&gt;Notificacion, NotificacionCoordinador&lt;br&gt;Bienestar, Clase, Examen&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#FEF3C7;strokeColor=#F59E0B;strokeWidth=2;size=15;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="930" y="480" width="270" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Flecha Frontend -> AuthService -->
+        <mxCell id="70" value="&lt;font&gt;Login / Auth JWT (REST)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;" edge="1" parent="1" source="3" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flecha Frontend -> UserService -->
+        <mxCell id="71" value="CRUD (REST)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;" edge="1" parent="1" source="3" target="20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Flecha Frontend -> ScheduleService -->
+        <mxCell id="72" value="Turnos, Notificaciones, Bienestar (REST)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;" edge="1" parent="1" source="3" target="30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UserService -> AuthService (sync jefe) -->
+        <mxCell id="73" value="&lt;font&gt;PUT /actualizar-jefe&lt;br&gt;(sync es_jefe_grupo)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;dashed=1;strokeColor=#3B82F6;" edge="1" parent="1" source="20" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ScheduleService -> UserService (get residents) -->
+        <mxCell id="74" value="&lt;font&gt;HTTP GET residentes&lt;br&gt;(via UserServiceClient)&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;strokeWidth=2;fontSize=10;dashed=1;strokeColor=#10B981;" edge="1" parent="1" source="30" target="20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Leyenda -->
+        <mxCell id="80" value="&lt;b&gt;Leyenda&lt;/b&gt;&lt;br&gt;&lt;hr&gt;━━━ REST API (frontend → servicio)&lt;br&gt;┅┅ HTTP interno (entre microservicios)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="620" width="300" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Nota JWT -->
+        <mxCell id="81" value="&lt;b&gt;Flujo de autenticación:&lt;/b&gt;&lt;br&gt;1. Frontend envía credenciales a AuthService&lt;br&gt;2. AuthService valida contra AuthServiceDB&lt;br&gt;3. AuthService devuelve JWT con rol y datos del usuario&lt;br&gt;4. Frontend usa JWT en cada request a los servicios&lt;br&gt;5. Cada servicio valida el JWT (sin volver a AuthService)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="700" width="350" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

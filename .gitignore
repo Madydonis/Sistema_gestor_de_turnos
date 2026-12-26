@@ -1,0 +1,22 @@
+# .net
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# frontend
+**/node_modules/
+**/dist/
+**/build/
+.env
+
+# sistema
+.DS_Store
+Thumbs.db
+**/publish/
+*.lscache
+.vs/
+.env*
+!.env.example

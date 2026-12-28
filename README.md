@@ -113,6 +113,4 @@ El despliegue en la nube está apagado. El proyecto se publica sin el historial 
 - [ ] Script o migraciones de la base de datos.
 - [ ] Pruebas automatizadas.
 
-## Autora
 
-Mady Sarahí Donis Barrera
